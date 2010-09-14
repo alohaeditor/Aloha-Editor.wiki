@@ -1,3 +1,3 @@
 Aloha Editor - The HTML5 Editor.
 
-Aloha Editor is a framework that makes the HTML5 Attribute contenteditable usable. It gives developers a clear API for selection an ranges that works for all browsers. It provides also an UI Interface which makes developers easy to extend with their own plugins. Aloha Editor is more than a rich text editor. It is a complete new user experience when editing content on the web.
+Aloha Editor is a framework that makes the HTML5 attribute contenteditable usable. It gives developers a clear API for selection an ranges that works for all browsers. It provides also an UI Interface which makes developers easy to extend with their own plugins. Aloha Editor is more than a rich text editor. It is a complete new user experience when editing content on the web.
