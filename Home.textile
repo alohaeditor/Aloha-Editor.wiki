@@ -1,3 +1,5 @@
-Welcome to the Aloha-Editor wiki!
+Aloha Editor is the HTML5 Editor - just edit.
+
+It gives users new possibilities to edit their content and developers a framework to develop easy to use interfaces for content editing. See the slides for the Aloha Editor concept http://www.slideshare.net/draftkraft/aloha-editor-contenteditable-useable.
 
 [[Usage]]
