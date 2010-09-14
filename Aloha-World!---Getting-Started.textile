@@ -1,6 +1,69 @@
 h1. Aloha World!
 
-Aloha World example is a simple web page including the Aloha Editor for editing title, teaser, and content sections of the web page. 
-When in the so called "designMode":http://www.w3.org/TR/html5/editing.html#designMode a document or part of its elements which have been configured to be editable can be modified directly in the browser.
+The Aloha World example is a simple web page including the Aloha Editor for editing title, teaser, and content sections of the web page. 
 
-A hover effects indicates the editable elements of the web page inviting you to easily perform the necessary changes on the content.
+h2. Editables and The Floating Menu
+
+When in the so called "designMode":http://www.w3.org/TR/html5/editing.html#designMode a document or part of its elements which have been configured to be "editable":http://www.w3.org/TR/html5/editing.html#editable can be modified directly in the browser. 
+
+!http://aloha.gentics.com/Aloha/AlohaWorld1.png!
+
+A hover effects indicates the Editables of the web page with colored outlines, inviting you to easily perform the necessary changes on the content. 
+<b>Just click to start editing!</b>
+
+!http://aloha.gentics.com/Aloha/yellow.png!
+
+As soon as you activate the editable, the Floating Menu will appear above the text to provide you with formatting options. The Floating Menu will adjust it's position according to your text cursor. If you want to pin the Floating Menu in place, you can achieve this by using the pin icon in the upper right corner of the panel.
+
+!http://aloha.gentics.com/Aloha/floating1.jpg!
+
+After you clicked inside an Editable, a cursor will appear. Start typing and using keyboard controls to add and modify text.
+
+h2. Basic Formatting
+
+By selecting a certain part of the text the Floating Menu will provide you with all possible formatting to be applied within the "Format" tab. You may also want to switch to the "Insert" tab, which allows you to insert new content elements such as tables. By clicking the respective buttons in the Floating Menu, a formatting can be applied and removed. If a formatting has already been applied to your text, the Floating Menu will display the corresponding buttons in pressed state, to reflect the markup.
+
+The Floating Menu also provides you with a Word-like button which is used to apply different headings or paragraph styles. You can also expand this dialog by clicking the icon on it's right-hand side.
+
+!http://aloha.gentics.com/Aloha/floating2.jpg!
+
+
+Some formattings (like paragraphs, headlines and lists) will replace other formattings. E.g. when you click "h1" when the cursors is inside a paragraph, the paragraph will be replaced by the heading.
+
+
+h2. How it's done!
+
+Configuring the Aloha Editor for your web page is straight forward!
+# Insert the Aloha Library
+# Configure Aloha plugins, like the core plugins Format and Table
+# Define Editables
+
+<pre>
+<!-- load aloha -->
+<script type="text/javascript" src="../core/aloha-0.0.111.js"></script>
+
+<!-- configure Aloha Plugin Settings -->
+<script type="text/javascript">
+GENTICS.Aloha.settings = {
+	"i18n": {"current": "en"},
+	"plugins": { 
+	 	"com.gentics.aloha.plugins.Format": { 
+			config : [ 'b', 'i','u','del','sub','sup', 'p', 'title', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'pre', 'removeFormat'],
+		  	editables : {
+				title	: [ ], // no formatting allowed
+				teaser 	: [ 'b', 'i', 'u', 'del', 'sub', 'sup'  ] // just basic formattings, no headers, etc.
+		  	}
+		} 
+ 	}
+};
+
+<!-- turn elements into editable Aloha coninous text -->
+$(document).ready(function() {
+	$('#title').aloha();
+	$('#teaser').aloha();
+	$('#content').aloha();
+});  
+</script>
+</pre>
+
+The Aloha editor is able to support any DOM Element, not just div-Tags: In the Aloha World example title, teaser, and content sections are realized with div and h1 HTML tags.
