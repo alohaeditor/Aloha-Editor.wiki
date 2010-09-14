@@ -30,6 +30,21 @@ The Floating Menu also provides you with a Word-like button which is used to app
 
 Some formattings (like paragraphs, headlines and lists) will replace other formattings. E.g. when you click "h1" when the cursors is inside a paragraph, the paragraph will be replaced by the heading.
 
+h2. Inserting Tables into your Content
+
+Another core plugin of Aloha is the Table plugin available from the "Insert" tab.  A table is added by selecting the corresponding icon in the floating menu of your editable area. By clicking the icon for "create table" a layer will open beneath the button and the size (rows and columns) of your table can be seleced. The table will be inserted at the given cursor position in your active editable area.
+
+The table contents then can be edited by
+
+* clicking into the respective table cells
+* tabbing through the cells
+** [Tab] Jumps into the '''next''' cell and selects its whole contents
+** [Shift]+[Tab]  Jumps into the '''previous''' cell and selects its whole contents
+* selecting one or more columns/rows
+* inserting new rows and columns
+* deleting rows and columns
+
+The text in the table can be formatted by using the available options in the floating menu.
 
 h2. How it's done!
 
