@@ -1,0 +1,1 @@
+Depending on the license(s) under which Aloha will be released it is possible that it will be used as the "Semantic Editor":http://wiki.iks-project.eu/index.php/Semantic_Editor by the "IKS project":http://iks-project.eu/
