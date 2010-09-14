@@ -1,0 +1,6 @@
+h1. Aloha World!
+
+Aloha World example is a simple web page including the Aloha Editor for editing title, teaser, and content sections of the web page. 
+When in the so called "designMode":http://www.w3.org/TR/html5/editing.html#designMode a document or part of its elements which have been configured to be editable can be modified directly in the browser.
+
+A hover effects indicates the editable elements of the web page inviting you to easily perform the necessary changes on the content.
