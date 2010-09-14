@@ -34,6 +34,8 @@ h2. Inserting Tables into your Content
 
 Another core plugin of Aloha is the Table plugin available from the "Insert" tab.  A table is added by selecting the corresponding icon in the floating menu of your editable area. By clicking the icon for "create table" a layer will open beneath the button and the size (rows and columns) of your table can be seleced. The table will be inserted at the given cursor position in your active editable area.
 
+!http://aloha.gentics.com/Aloha/table_insert.jpg!
+
 The table contents then can be edited by
 
 * clicking into the respective table cells
@@ -43,6 +45,8 @@ The table contents then can be edited by
 * selecting one or more columns/rows
 * inserting new rows and columns
 * deleting rows and columns
+
+!http://aloha.gentics.com/Aloha/table_result.jpg!
 
 The text in the table can be formatted by using the available options in the floating menu.
 
@@ -81,4 +85,5 @@ $(document).ready(function() {
 </script>
 </pre>
 
-The Aloha editor is able to support any DOM Element, not just div-Tags: In the Aloha World example title, teaser, and content sections are realized with div and h1 HTML tags.
+The Aloha editor is able to support any DOM Element, not just div-Tags: In the Aloha World example title, teaser, and content sections are realized with div and h1 HTML tags. 
+The configuration of the Format plugin shows that, different formatting options can be configured for the editables. This way, whil the title can not be formatted, the teaser section allows basic formatting (e.g. bold, italic, etc.), in the content section the Floating Menu provides all available options.
