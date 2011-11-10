@@ -12,5 +12,3 @@ An API for messages:
 ** in place message  (close to the editable?)
 ** hint bubble style messages
 ** growl style messages
-
-[[Category:Developer]]
