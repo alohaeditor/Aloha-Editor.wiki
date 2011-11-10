@@ -1,0 +1,211 @@
+{{Working Draft
+  | topic = Aloha Blocks
+  | status = currently implementing
+  | responsible = Haymo Meran, Christopher Hlubek, Sebastian Kurfürst
+  | documentation = ...
+  | demo = https://github.com/alohaeditor/Aloha-Editor/tree/dev-blocks/src/demo/block}}
+
+* [[Aloha_Blocks/Glossary]] defines the relevant key terms for Aloha Block Implementation
+* [[Aloha_Blocks/Testcases]] defines test cases
+
+==Block functionality==
+The functionality is provided by the Aloha-Plugin-Block. (Some functionality, especially block handling is implemented in the core or the utils).
+
+Aloha blocks (following called '''blocks''') are non editable parts inside an Aloha Editor editable, that can be handled by the editor and which may contain static or dynamic data. 
+
+* The content of block elements is unknown to the Aloha Editor or the block plugin
+* Every block has a property '''id'''. If a block has no defined '''id''', Aloha Editor sets a GUID as '''id'''
+* Blocks are either '''span''' or '''div''' elements
+* A block renderer renders the block content
+* The block renderer can use static templates or dynamic templates provided by a backend service (in case of a CMS you could use the CMS render engine)
+* Blocks may have properties, which may be modified by editors and are stored in the HTML attributes of block elements
+* The HTML attributes are the only values passed to the block renderer
+* When calling the ''.getContents()'' of the surrounding ''editable'' the contents of block elements is emptied
+* Aloha blocks may contain editables
+
+==Block configuration==
+{{warning|It should be possible to restrict block insertion by configuration.}}
+
+===HTML===
+All '''span''' and '''div''' elements with the class '''aloha-block''' are automatically recognized as blocks.
+In some cases it is necessary to provide more data for backend processing. This attributes are passed to the Aloha block renderer and pass through the ''.getContents()'' method.
+<pre>
+<div id="content">
+Hello <span class="aloha-block" data-aloha-block-renderer="mailtemplate" data-aloha-block-prop="cn">Haymo Meran</span>,
+The following item left our stock
+<div class="aloha-block">
+<table>
+<tr><td><img src="img.png"></td><td>Super fancy laptop</td></tr>
+</table>
+</div>
+</div>
+</pre>
+
+===JS===
+You may define blocks dynamically or in the Aloha Editor configuration.
+<pre>
+<script>
+Aloha.block.defaults = {
+  '.placeholder': {},
+ '.address': {
+      renderer: 'Gentics.AddressRenderer',
+      addressFormat: 'US' // Default Value
+  }
+ };
+</script>
+
+<div id="content">
+Hello <span class="placeholder">Haymo Meran</span>,
+The following item left our stock
+<div id="list">
+<table>
+<tr><td><img src="img.png"></td><td>Super fancy laptop</td></tr>
+</table>
+</div>
+</div>
+<script>
+  $('#list').alohaBlock({
+      renderer: 'Gentics.AddressRenderer',
+      addressFormat: 'US' // Default Value
+  });
+</script>
+</pre>
+
+==Block handling==
+===Visualization of blocks===
+See [[Concept|Aloha Concept]]
+====info====
+When an editable is activated all blocks inside that editable are highlighted via a css class info. The visual representation should be background yellow.
+====focus====
+When a block gets the focus all surrounding editables remain activated (editable path). The activated block is marked with a css class "focus". Selected blocks get a css class focus. The visual representation should be background blue and an outline border (It could be that the block element is covered by its content and the background therefore not visible)
+
+====selection====
+{{warning|How should a block behave when only part of a selection}}
+
+====drag &amp; drop====
+
+* '''is only possible for blocks which are inside an editable'''
+* When a block has the focus, it gets a floating outline drag handle. 
+* Editors may start dragging the block using the drag handle.
+* the target areas where the block can be dropped are outlined with info color.
+* During dragging the block is visible with a transparency of 60% and the source block looses its focus state and gets transparent with 60% as well.
+* When the user stops is mouse move for 1200ms the block is moved to the new location with transparency 60%. 
+* When the user releases the mouse transparency is removed.
+* When the user presses ESC the source block is focused and the D&D stops.
+* When a block is release in a non drop area the block is deleted and a deletion symbol (puffing cloud symbolizes the deletion)
+
+===Caret positioning===
+* Caret position left before a block: keypress right jumps to the right end of the block
+* Caret position right after a block: keypress left jumps to the left end of the block
+
+===Block Selection===
+* Position left before a block keypress Shift+right jumps to the right end of the block
+* Position right before a block keypress SHIFT+left jumps to the left end of the block
+* A click on the block selects it and bubbles the event up
+* When a selection starts before a block and ends after the block is part of the selection
+
+===Manipulating blocks===
+{{warning|Define behavior when an Aloha block '''div''' (HTML block) element is moved to an HTML inline element or hybrid elements such as '''li''', etc. Should Aloha Editor check block contents and/or block consistency on startup? }}
+TODO
+==== Drag N Drop ====
+By default the whole block is draggable. This is optional. Blocks can be moved always using the drag &amp; drop handle which is always floating outside the block at the top close to the opt/left position of the block element.
+Reference when implementing D&amp;D funcitonality:
+* http://www.quirksmode.org/js/dragdrop.html
+* http://ln.hixie.ch/?start=1115899732&count=1
+* http://dev.opera.com/articles/view/accessible-drag-and-drop/
+
+==== Cut/Paste ====
+TODO
+==== Delete ====
+* click on a symbol close to the drag handle can delete a block
+* DEL deletes a focused block
+* BACKSPACE deletes a focused block
+* Caret position left before a block: keypress DEL deletes the block
+* Caret position right after a block: keypress BACKSPACE deleted the block
+
+===Inserting blocks===
+You may insert blocks at runtime.
+
+Simple block insertion:
+<pre>
+Aloha.block({default:'Some content'}).appendTo('#block-container');
+</pre>
+
+This example inserts a block for the renderer '''mailtemplate''' with property '''mail''' and the displayed value '''h.meran@nospam.com''':
+<pre>					
+GENTICS.Utils.Dom.addMarkup(Aloha.Selection.rangeObject, Aloha.block({
+	'renderer':'mailtemplate',
+	'prop':'mail',
+	'default':'h.meran@nospam.com'
+}));
+</pre>
+
+If there is content selected the selected content should be passed to the renderer as selected content. 
+<pre>					
+GENTICS.Utils.Dom.addMarkup(Aloha.Selection.rangeObject, Aloha.block({
+	'default':Aloha.Selection.rangeObject
+}));
+</pre>
+
+===.getContents() with blocks===
+When you call the ''.getContents()'' of an editable with blocks the content of blocks is emptied.
+
+Example:
+<pre>					
+<div id="content">
+Hello <span class="aloha-block" data-aloha-block-renderer="mailtemplate" data-aloha-block-prop="cn">Haymo Meran</span>
+</div>
+<script>
+console.log(Aloha.getEditableById('content').getContents());
+</script>
+</pre>
+The output of the example will be:
+<pre>
+Hello <span id="mailcn" class="aloha-block" data-aloha-block-renderer="mailtemplate" data-aloha-block-prop="cn"></span>
+</pre>
+
+The contents of blocks can be maintained:
+<pre>
+console.log(Aloha.getEditableById('content').getContents({'removeblockcontent':false}));
+</pre>
+The output of the example will be:
+<pre>
+Hello <span id="mailcn" class="aloha-block" data-aloha-block-renderer="mailtemplate" data-aloha-block-prop="cn">Haymo Meran</span>
+</pre>
+
+You can get the current content of a of a block with
+<pre>
+console.log(Aloha.getBlock('#content').getCurrentContents());
+</pre>
+
+or from the renderer with the following ''.getContents()'', where ''blockparams'' override the parametes of the block
+<pre>
+console.log(Aloha.getBlock('#content').getContents(blockparams));
+</pre>
+
+==Block rendering==
+Every block can be (re)rendered at any time consistently with HTML attributes of the block element. 
+Eg.
+<pre>
+<div id="content">
+Hello <span id="mailcn" class="aloha-block" data-aloha-block-renderer="mailtemplate" data-aloha-block-prop="cn"></span>
+</div>
+</pre>
+When you call the ''render'' method with the block '''id''', Aloha Editor will look for a block renderer in the HTML attribute ''data-aloha-block-renderer'' of the block, in this case '''mailtemplate'''. If no renderer is defined the '''default''' block renderer is used.
+Blocks are rendered asynchronously. Before rendering an event '''aloha-block-render-start''' and when finish an event '''aloha-block-render-stop''' is thrown.
+<pre>
+Aloha.block('#mailcn').render();
+</pre>
+The user defined renderer '''mailtemplate''' could result in:
+<pre>
+<div id="content">
+Hello <span class="aloha-block" data-aloha-block-renderer="mailtemplate" data-aloha-block-prop="cn">Haymo Meran</span>
+</div>
+</pre>
+===Default block renderer===
+The default renderer is used if no '''data-aloha-block-renderer''' attribute is available. The default renderer uses the content of the HTML node at the time the block is initialized.
+
+===User defined block renderer===
+You may define your own block renderer using the following API.
+
+TODO define API.
