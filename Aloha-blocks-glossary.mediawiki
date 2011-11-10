@@ -69,5 +69,3 @@ This is according to the XML / HTML specs
 === Editable ===
 
 * An element being '''content-editable''' AND controlled by Aloha.
-
-[[Category:Developer]]
