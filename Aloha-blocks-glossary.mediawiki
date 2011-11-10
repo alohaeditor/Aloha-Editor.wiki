@@ -1,5 +1,3 @@
-back to [[Aloha Blocks]]
-
 Here, the most important terms related to block handling are defined.
 
 === Aloha Block (short form: Block) ===
