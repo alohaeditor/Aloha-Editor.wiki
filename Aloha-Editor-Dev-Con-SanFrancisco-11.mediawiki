@@ -1,0 +1,107 @@
+{{info|Registration open, Conference is free of charge (Hacker Dojo is happy about a $10 donation)}}
+http://www.aloha-editor.org/images/devcon-sanfrancisco-onair-flat.png
+=Aloha Editor Developer Conference=
+
+==Target audience (topics)==
+* CMS or web editing software developers
+* Javascript developers
+
+==When and Where==
+When: June 6th to 8th 2011 10am PDT
+
+Where :  Hacker Dojo, 140A South Whisman Rd, Mountain View, CA 94041, (650) 898-7925 [http://maps.google.at/maps?f=q&source=s_q&hl=de&geocode=&q=hacker+dojo&aq=&sll=48.227519,16.35142&sspn=0.007805,0.018346&ie=UTF8&hq=hacker+dojo&hnear=&radius=15000&ll=37.388709,-122.06377&spn=0.07106,0.14677&z=13 map]
+
+==Get Together the day before==
+We meet that day before at 6pm at Hacker dojo to get in touch. You are encouraged to join in.
+
+You're on top of the game. Thanks for shainrg.
+
+==Accommodation==
+* Hilton Garden Inn, Silicon Valley, 840 E. El Camino Real, Mountain View, California , 1-650-964-1700
+** Distance from venue about 1 mile
+** Approximate Cost: $179 with code GSG until May 15th
+
+* Hotel Avante, 860 East El Camino Real, Mountain View, California, 1-800-538-1600
+** Distance from venue about 0.8 mile
+** Approximate Cost: From ~$175 a night
+
+* Crestview Hotel, 901 East El Camino Real, Mountain View, CA, 1-650-966-8848
+** Distance from venue about 1.2 mile2
+** Approximate Cost: From ~$85 a night
+** www.hotelcrestview.com
+
+=Airport Transfer=
+==Public Transportation==
+==Taxi==
+
+=Preparation=
+The conference will be help as Barcamp and Hackathon. A Hackathon is an event where programmers meet to do collaborative computer programming.
+BarCamp is an ad-hoc event born from the desire for people to share and learn in an open environment. It is an intense event with discussions, demos and interaction from attendees.
+Anyone with something to contribute or with the desire to learn is welcome and invited to join. When you come, be prepared to share with others. When you leave, be prepared to share it with the world.
+
+* All presentations are scheduled the first day. 
+* Prepare in advance (talk should be 45 min incl discussion) and come early to get a slot on the wall.
+* after each talk we have a 15 min break
+* Presenters have 1 min to explain their talk or to invite people to join their hack session
+* The people present at the event will select the talks/hacks they want to see.
+* Presenters are responsible for making sure that notes/slides/audio/video of their [[Aloha Editor Dev Con SanFrancisco 11 presentations|presentations are published]] on the web for the benefit of all and those who can’t be present.
+
+==Timetable==
+10:00am - '''Keynote'''
+
+11:00am - ''Orders in for lunch''
+
+11:30am - '''Aloha Midgard Create''' ([http://bambuser.com/channel/alohaeditor/broadcast/1719639 video], [http://www.slideshare.net/bergie/midgard-create-and-vie slides])
+
+12:00pm - '''Commenting Plugin'''
+
+01:00pm - ''Lunch''
+
+02:00pm - '''Repositories'''
+
+03:00pm - '''Benjamin Lupton'''
+
+07:00pm - ''BBQ''
+
+==Proposed talks, hacks, discussions==
+* Contributing to Aloha Editor (team, roles, architecture, technology, repository, building) by [[User:Balupton|Balupton]]
+* Migration to jQuery UI (status, technical overview, call to arms) by [[User:Balupton|Balupton]]
+* Writing a plugin that inserts an hint box
+* Use RDFa as data format (Aloha-Plugin-VIE, see [http://bergie.github.com/VIE/ VIE API])
+* Get drag and drop upload and image resize running
+* Connect my backend with the repository API
+* Threaded inline commenting
+* [http://bergie.iki.fi/blog/introducing_the_midgard_create_user_interface/ Midgard Create] - example of full-WYSIWYG, decoupled content management
+* Drupal 7 front-end inline editing via RDFa and Aloha Editor -- see prototype [http://iksfordrupal.net/screencast screencast]
+
+==Register==
+The Aloha Editor Dev Con is '''free''' thanks to our sponsors but due space limited to 60 persons. To register just add your name and other information to the list below. 
+
+===Participants===
+# Haymo Meran (Italy, [http://twitter.com/draftkraft twitter], [http://gentics.com Gentics]) - aloha team member
+# Nicolas Karageuzian (France) - [http://twitter.com/nka_11 twitter] aloha team member
+# Petro Salema (Tanzania, [http://petrosalema.com PetroSalema.com]) - frontend developer
+# Henri Bergius (Finland, [http://bergie.iki.fi bergie.iki.fi]) - Midgard core developer, IKS project member
+# Martin Edenhofer (Germany, [http://twitter.com/medenhofer twitter], [http://edenhofer.de/ edenhofer.de]) - open source guy; OTRS developer/OTRS Inventor
+# Richard D. Worth (USA, [http://twitter.com/rworth twitter], [http://rdworth.org/ rdworth.org]) - jQuery UI project lead
+# Christopher Hlubek (Germany, [http://twitter.com/hlubek twitter], [http://www.networkteam.com networkteam GmbH]) - TYPO3 5 core team Member
+# Berit Jensen (Germany, [http://twitter.com/berit_jensen twitter], [http://www.networkteam.com networkteam GmbH]) - TYPO3 5 core team Member
+# Scott González (USA [http://twitter.com/scott_gonzalez twitter], [http://scottgonzalez.com scottgonzalez.com]) - jQuery UI dev lead
+# Nils Dehl (Germany, [http://twitter.com/nilsdehl twitter], [http://www.dkd.de dkd])) - TYPO3 5 core team member
+# Raphaella Ramler (Austria) - Aloha Editor team member
+# Kirk Austin (San Francisco) - Aloha Editor enthusiast
+# Ken Penn - impressed with aloha editor preso @ jQuery conference
+# Tobias Steiner (Austria, [http://gentics.com Gentics]) - Aloha Editor core developer
+# Doug Chang - google
+# members of the Hacker Dojo Team
+
+===Telecommuters===
+# Benjamin Lupton (Australia, [http://twitter.com/balupton twitter], [http://github.com/balupton GitHub]) - aloha team member
+
+===Maybes===
+# Rene Kapusta (Austria, [http://twitter.com/rene_kapusta twitter], [http://evo42.net evo42 communications]) - Aloha team member; Drupal / Linked Open Data / Semantic Web Tech
+# Jochen Rau (USA, [http://twitter.com/jocrau twitter], [http://www.typoplanet.com typoplanet]) - TYPO3 Core Team Member
+
+==Also on at the same time==
+* Semantic technology conference 2011 http://semtech2011.semanticweb.com/
+* TYPO3 conference 2011 http://t3con11-sf.typo3.org/
