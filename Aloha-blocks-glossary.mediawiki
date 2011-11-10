@@ -1,0 +1,73 @@
+back to [[Aloha Blocks]]
+
+Here, the most important terms related to block handling are defined.
+
+=== Aloha Block (short form: Block) ===
+
+Main Defininition:
+
+* are '''non-editable elements''' on a website, which have some attributes being manipulated by the end user through the Aloha interface.
+* can occur inside '''Editables''', but also outside '''Editables'''
+* can contain nested '''Editables'''
+* are rendered by a '''Block Renderer'''
+* content of the block unknown to the '''Block Plugin''' or '''Aloha Core'''
+
+External API:
+
+* A block has '''Properties''' as key-value pairs
+
+Restrictions:
+
+* '''not possible to nest blocks directly inside blocks'''
+
+=== Block Plugin === 
+
+* Aloha Plugin which implements the Block functionality
+
+=== Block Renderer ===
+
+* Object responsible for rendering a block.
+* Follows '''Command Design Pattern'''
+* is implemented by the user
+* Example: calls backend service via AJAX
+
+=== Block Attributes ===
+
+* are simple key-value pairs
+* stores in the DOM as HTML5 Data attributes (there seems to be no limitation on HTML attribute length http://stackoverflow.com/questions/1496096/is-there-a-limit-to-the-length-of-html-attributes)
+* are the Parameters for the '''Block Renderer'''
+
+Examples:
+Simple for an address
+<pre>{ 
+name: Haymo
+Phone: 12345
+}</pre>
+internally serialized as 
+<pre><div data-name="Haymo" data-phone="12345" /></pre>
+
+Storing a internal ID for/from a backend service
+<pre>
+{ 
+about: 323345 
+}</pre>
+internally serialized as
+<pre><div about="323345"  /></pre>
+
+Edge case: having an inline HTML template
+<pre>{
+template: &lt;p class="tip {tip-type}"&gt;{tip-content}&lt;/p&gt;
+tip-type: warning
+tip-content: You are breaking the system!
+}</pre>
+
+internally serialized as
+<pre><div data-template="&amp;lt;p class=&amp;quot;tip {tip-type}&amp;quot;&amp;gt;{tip-content}&amp;lt;/p&amp;gt;" data-tip-type="warning" data-tip-content="You are breaking the system!" /></pre>
+
+This is according to the XML / HTML specs
+
+=== Editable ===
+
+* An element being '''content-editable''' AND controlled by Aloha.
+
+[[Category:Developer]]
