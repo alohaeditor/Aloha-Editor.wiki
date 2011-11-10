@@ -16,9 +16,6 @@ community support
 
 Mobile devices are not yet supported. Put your ideas for iPad, iPhone, Android, Windows mobile (hehe) in the [[Aloha mobile ideas]]
 
-[[Category:Developer]]
-
-
 == Known Issues ==
 
 * Using the 'Better Pop Up Blocker - Version: 2.1.6' Chrome Plugin causes javascript errors and aloha will therefore not work.
