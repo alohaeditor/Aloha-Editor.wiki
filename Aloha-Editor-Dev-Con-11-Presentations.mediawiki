@@ -9,8 +9,6 @@
 
 [http://www.slideshare.net/draftkraft/aloha-editor-devcon-2011-vienna-keynote Aloha Editor DevCon 2011 Vienna keynote]
 
-Yo, that's what's up trthufully.
-
 ==Introduction to general UI changes==
 
 ==The secret of Aloha Editor links and repositories==
