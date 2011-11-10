@@ -1,0 +1,19 @@
+[[Aloha Editor Dev Con 11]]
+
+==Aloha Editor DevCon Vienna 2011 keynote==
+* contenteditable useable
+* outstanding user experience
+* vivid community
+* visible roadmap development
+* active communication
+
+[http://www.slideshare.net/draftkraft/aloha-editor-devcon-2011-vienna-keynote Aloha Editor DevCon 2011 Vienna keynote]
+
+Yo, that's what's up trthufully.
+
+==Introduction to general UI changes==
+
+==The secret of Aloha Editor links and repositories==
+==Real-time collaborative editing and how to integrate it in Aloha Editor==
+Slides: [http://www.slideshare.net/bflueras/real-timecollaborativeeditorpresentation Real-time collaborative editor]
+
