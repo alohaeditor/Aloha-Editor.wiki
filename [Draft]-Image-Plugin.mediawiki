@@ -25,7 +25,7 @@ h3. Problems
 * '''CLOSED in [http://github.com/nka11/Aloha-Editor/commit/7f8b44fdd23f634412048f2cd20390e1341ccf2b 7f8b44f]''' All thoses buttons and fields can't be handled with basic FloatingMenu Objects. [http://github.com/alohaeditor/Aloha-Editor/issues#issue/20 see here] 
 ** Use FloatingMenu API as in format plugin (need help)
 
-== DragAndDrop File (see [[Drag&DropFiles]]) ==
+== DragAndDrop Files ==
 
 * img plugin behaviour : push the base64 img data in src attribute in event if dropped file is image type (filtering mime/type) - '''DONE'''
 * configurable default max width/height for displayed img
