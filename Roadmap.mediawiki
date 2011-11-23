@@ -5,7 +5,7 @@ This document cover release cycle and roadmap planing. For changes in current re
 Releases are planned approximately a year a ahead. When time comes closer the release date gets more accurate. See [http://blogs.gnome.org/bolsh/2011/02/07/drawing-up-a-roadmap/](http://blogs.gnome.org/bolsh/2011/02/07/drawing-up-a-roadmap/) for roadmap planning issues. 
 Our release cycle follows [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
 
-You may follow the weekly meetings on [http://aloha-editor.org/wiki/Weekly_Core_Conference](http://aloha-editor.org/wiki/Weekly_Core_Conference)
+You may follow the weekly meetings on [[Weekly Core Conference]]
 
 ==== What do the version numbers mean? ====
 
