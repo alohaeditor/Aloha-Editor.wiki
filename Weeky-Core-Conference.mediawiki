@@ -1,4 +1,5 @@
 == 23.11.2011 ==
+Petro, Norbert, Johannes, Rene, Clemens
 * Document what needs to be documented
 ** answer internal questions on the core first
 ** Clemens will start skeletal documentation with headlines for all important things + TODO markers
