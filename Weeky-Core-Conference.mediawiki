@@ -1,3 +1,15 @@
+== 23.11.2011 ==
+* Document what needs to be documented
+** answer internal questions on the core first
+** Clemens will start skeletal documentation with headlines for all important things + TODO markers
+* Checklist for commits
+** obey coding guidlines http://docs.jquery.com/JQuery_Core_Style_Guidelines
+** every method you touched during your implementation has to have a JSDoc
+** there has to be a customer-friendly CHANGELOG.md entry that describes your change
+** add a test (if it makes sense) and/or document the steps to manually test it (in a separate guides page)
+** document your changes in a guide
+** do a pull request
+
 == 9.11.2011 ==
 
 * Haymo
