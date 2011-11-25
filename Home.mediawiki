@@ -8,8 +8,6 @@ Aloha Editor is a framework that makes the HTML5 attribute contenteditable usabl
 
 [[Browser Support]]
 
-And be sure to stick to our
-[[Commit Checklist]]
-or yuor changes most likely won't make it :)
+And be sure to stick to our **[[Commit Checklist]]** or yuor changes most likely won't make it :)
 
 More Information: https://github.com/alohaeditor/Aloha-Editor/wiki/_pages
