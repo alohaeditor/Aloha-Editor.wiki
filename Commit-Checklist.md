@@ -1,6 +1,6 @@
 Prior to each commit be sure to obey the 6 commandments of committing to the Aloha Editor core:
 
-1. obey **coding guidlines** http://docs.jquery.com/JQuery_Core_Style_Guidelines
+1. obey **coding guidlines** http://aloha-editor.org/builds/development/latest/doc/guides/output/style_guide.html
 1. write **JSDoc** for every method you touched during your implementation
 1. write a **human-readable :) CHANGELOG.md** entry that describes your change
 1. add a **qunit test** (if it makes sense) and/or document the **steps to manually test it** (in a separate guides page)
