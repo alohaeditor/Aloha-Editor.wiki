@@ -1,3 +1,24 @@
+== 21.12.2011 ==
+Johannes
+* currently preparing an Aloha Editor release which will feature Aloha minified again!
+* repairing JSLint errors (started @600 errors, now @300)
+* helped to get Wordpress plugin running with Aloha RC0.20.0-RC9
+
+Tobias
+* had no time to work on Alohe Editor
+
+Norbert
+* had no time to work on Aloha Editor
+
+Rene
+* created/fixed configurable hotkeys for formatting plugin
+* worked on php examples for demos
+* updating all the old demos (moby dick and so on)
+* bugfixing, guides, answering forum questions
+
+Clemens
+* worked on Aloha Blocks with sebastian kurfürst
+
 == 23.11.2011 ==
 Petro, Norbert, Johannes, Rene, Clemens
 * Document what needs to be documented
