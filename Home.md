@@ -8,7 +8,7 @@ Aloha Editor is a framework that makes the HTML5 attribute contenteditable usabl
 [Boilerplate Demo](http://aloha-editor.org/builds/development/latest/src/demo/boilerplate/)
 
 ### Developer resources
-[[Weeky Core Conference]]
+[[Weekly Core Conference]]
 
 [[Roadmap]]
 
