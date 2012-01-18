@@ -1,3 +1,26 @@
+== 18.01.2012 ==
+Norbert
+* had no time, will not have time next week as he's in other projects right now
+Johannes
+* stable release in december
+* hotfix release this friday
+* will do another hotfix release
+* fixed some jslint errors and did a pull request
+* merged some pull requests
+* helped Petro with IE7 crash bug
+Petro
+* bugfixes
+* jQuery UI IE7 bug - was a jQuery bug
+* obsoleting scopes
+Rene
+* closed pullrequests and github issues
+* did a bit of runty
+* started with Aloha Editor integration for impress.js
+* updated website
+* fixes copy & paste for word - will continue to work on this
+Clemens
+* merged laktek's pull request
+* will have a look at Aloha Blocks
 == 21.12.2011 ==
 Johannes
 * currently preparing an Aloha Editor release which will feature Aloha minified again!
