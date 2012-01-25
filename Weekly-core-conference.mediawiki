@@ -1,3 +1,27 @@
+== 25.01.2012 ==
+Norbert
+* had no time, will not have time next week as he's in other projects right now
+Johannes
+* aloha 0.20.3 release
+* cleaned branches (release, hotfix branches)
+* now there's just one hotfix branch left. old hotfix branches can be re-created from tags
+* may help Rene with aloha website
+* Aloha CDN deoployment
+Tobias
+* removed makeClean and replaced it by annotation with class="aloha-ui-wrapper" for wrappers, and "alola-cleanme" for elements that should be removed as a whole
+* there are methods to assign those classes
+Rene
+* getSatisfaction, updated website
+* Copy & Paste fixes
+* Aloha Blog
+* disqus for Aloha Guides
+Petro
+* fixes and pull requests for IE, FloatingMenu
+* feedback to Scott Gonzales about the jQuery UI
+* suggested that we should use Google-Style/YUI parameter annotation
+Clemens
+* had no time to work on Aloha Editor last week except some project review on jQuery UI integration
+
 == 18.01.2012 ==
 Norbert
 * had no time, will not have time next week as he's in other projects right now
