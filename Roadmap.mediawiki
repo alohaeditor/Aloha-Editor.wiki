@@ -15,13 +15,11 @@ You may follow the weekly meetings on [[Weekly Core Conference]]
 
 === Roadmap ===
 
-==== 0.21.x Dec 2011====
+==== 0.21.x Jan 2011====
 * Website Enhancements
 ** Screencasts
-*** *Have some awesome sreencast examples for how to use, develop and extend Aloha Editor - perhaps recordings of the IKS Seminar as well*
-* Website Enhancements for the release
-** Creating Podcasts / Screencasts
-** Create Blog
+** Add a blog
+** link the current guides
 * Settings Compilation/Bundling
 * Translation Compilation/Bundling
 * [[Aloha Blocks]]
@@ -39,7 +37,7 @@ You may follow the weekly meetings on [[Weekly Core Conference]]
 ** underline
 ** unlink
 
-==== 0.21.x Jan 2012====
+==== 0.22.x Feb 2012====
 * Shed ExtJS and Adopt jQuery UI
 ** http://aloha-editor.org/wiki/Migration_to_jQuery_UI
 ** https://github.com/alohaeditor/Aloha-Editor/issues#issue/55
