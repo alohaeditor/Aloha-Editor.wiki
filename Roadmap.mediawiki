@@ -15,7 +15,7 @@ You may follow the weekly meetings on [[Weekly Core Conference]]
 
 === Roadmap ===
 
-==== 0.21.x Jan 2011====
+==== 0.21.x Jan 2012====
 * Website Enhancements
 ** Screencasts
 ** Add a blog
@@ -37,7 +37,7 @@ You may follow the weekly meetings on [[Weekly Core Conference]]
 ** underline
 ** unlink
 
-==== 0.22.x Feb 2012====
+==== 0.22.x Mar 2012====
 * Shed ExtJS and Adopt jQuery UI
 ** http://aloha-editor.org/wiki/Migration_to_jQuery_UI
 ** https://github.com/alohaeditor/Aloha-Editor/issues#issue/55
