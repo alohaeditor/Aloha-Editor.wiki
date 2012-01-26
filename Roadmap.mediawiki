@@ -79,6 +79,7 @@ You may follow the weekly meetings on [[Weekly Core Conference]]
 ** Developer Network and Showcase
 *** *Developers can register on the Aloha Editor website and showcase what they are building with Aloha Editor, as well as give praise and feedback** Full Screen Mode for Editing
 * Got ideas? Add them here
+* Google Fonts picker
 * Spellchecker
 * remove jQuery from the core.
 ** still use it, but allow inclusion from google CDN or local hosting.  Would make it easier to integrate Aloha into an existing project.
