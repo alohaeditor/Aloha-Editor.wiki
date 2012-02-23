@@ -39,6 +39,8 @@ becomes:
 Added 5th may 2011:
 Would it be possible to make a fake onscreen keyboard for iOS and Android? I'm aware that it would not look the same as the default, but as long as it works - right?  In future releases we could add skins for default iphone & android looks. For maximum compability we could add a button to hide/show the keyboard in Aloha's floating menu.
 
+A fake onscreen keyboard (at least on Android) would ruin the [http://8pen.com 8pen] and other alternative input systems. It would be better to somehow tell the browser to show the keyboard. (comment added 22 Feb 2012 by techgurufloyd)
+
 == Related Links ==
 
 * bug report in android: http://code.google.com/p/android/issues/detail?id=8253 "it's a perfect opportunity for open source contributions. Your ideas on how to fix bugs or add features to the platform are very welcome."
