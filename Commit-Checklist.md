@@ -6,3 +6,7 @@ Prior to each commit be sure to obey the 6 commandments of committing to the Alo
 1. add a **qunit test** (if it makes sense) and/or document the **steps to manually test it** (in a separate guides page)
 1. document your changes in a **guide**
 1. do a **pull request**
+
+# Pull Request Rules
+
+Create separate branches from which you create a pull request. This has the advantage that you don't pollute your pull request branch with multiple commits. Once a branch contains polluted with many commits it is very hard to merge it. I suggest creating branches for hotfixes, docu changes and for each new feature or changed feature a new branch. If possible those branches should always be branched from upstream.
