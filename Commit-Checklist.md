@@ -1,4 +1,4 @@
-Prior to each commit be sure to obey the 6 commandments of committing to the Aloha Editor core:
+Prior to each commit be sure to obey the n commandments of committing to the Aloha Editor core:
 
 1. obey **coding guidlines** http://aloha-editor.org/builds/development/latest/doc/guides/output/style_guide.html
 1. write JSLint compliant code
