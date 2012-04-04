@@ -11,8 +11,10 @@ Prior to each commit be sure to obey the 6 commandments of committing to the Alo
 
 # Pull Request Rules
 
-* Create separate branches from which you create a pull request. This has the advantage that you don't pollute your pull request branch with multiple commits. Once a branch is polluted with many commits it is very hard to merge it. 
+1. Create separate branches from which you create a pull request. This has the advantage that you don't pollute your pull request branch with multiple commits. Once a branch is polluted with many commits it is very hard to merge it. 
 
 We suggest creating branches for hotfixes, docu changes and for each new feature or changed feature a new branch. If possible those branches should always be branched from upstream.
 
-* Do *not* pull your own pull requests ;)
+1. Do *not* pull your own pull requests ;)
+
+1. Add the commit checklist at the bottom to your pull request.
