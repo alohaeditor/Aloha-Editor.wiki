@@ -7,7 +7,7 @@ Prior to each commit be sure to obey the n commandments of committing to the Alo
 1. add a **qunit test** (if it makes sense) and/or document the **steps to manually test it** (in a separate guides page)
 1. test your changes in Internet Explorer 7, 8, 9 and the latest Firefox and latest Chrome
 1. document your changes in a **guide**
-1. do a **pull request**
+1. include this list in a your **pull request**
 
 # Pull Request Rules
 
