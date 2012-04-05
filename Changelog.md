@@ -5,4 +5,4 @@ Example:
 Changes for the hotfix branch go into build/hotfix-changelog.md
 Changes for the dev branch go into build/dev-changelog.md
 
-Once a release will be executed the buildmaster will fetch all new changelog entries from the xxx-changelog.md file and merge them in the CHANGELOG.md file.
+Once a release is executed, the buildmaster will fetch all new changelog entries from the xxx-changelog.md files and merge them in the CHANGELOG.md file.
