@@ -14,6 +14,10 @@ Aloha Editor is a framework that makes the HTML5 attribute contenteditable usabl
 
 [[Browser Support]]
 
+### Licensing
+
+http://www.alohaeditor.org/license.php
+
 ### Contributor Guidelines
 
 Sign the Contributor License Agreement
