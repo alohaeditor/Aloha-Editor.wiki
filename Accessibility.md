@@ -1,6 +1,8 @@
 Here we'll define and track everything related to Keyboard Accessibility in Aloha Editor.
 
-See also issue [#590](https://github.com/alohaeditor/Aloha-Editor/issues/590)
+See also issues:
+* [#590](https://github.com/alohaeditor/Aloha-Editor/issues/590)
+* [#592](https://github.com/alohaeditor/Aloha-Editor/issues/592)
 
 The AE should both be accessible & produce well formatted HTML.
 
@@ -11,7 +13,6 @@ Current Demo Link - ??
 * Proper use of ARIA
 
 ## ATAG 2.0 AA Issues
-
 
 
 
