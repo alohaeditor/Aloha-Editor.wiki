@@ -2,7 +2,8 @@ Here we'll define and track everything related to Keyboard Accessibility in Aloh
 
 See also issues:
 * [#590](https://github.com/alohaeditor/Aloha-Editor/issues/590)
-* [#592](https://github.com/alohaeditor/Aloha-Editor/issues/592)
+* [#591](https://github.com/alohaeditor/Aloha-Editor/issues/592)
+* [#592](https://github.com/alohaeditor/Aloha-Editor/issues/591)
 
 The AE should both be accessible & produce well formatted HTML.
 
