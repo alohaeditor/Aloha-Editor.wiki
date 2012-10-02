@@ -5,6 +5,8 @@ See also issues:
 * [#591](https://github.com/alohaeditor/Aloha-Editor/issues/592)
 * [#592](https://github.com/alohaeditor/Aloha-Editor/issues/591)
 
+Tagged with [Accessibility](https://github.com/alohaeditor/Aloha-Editor/issues?labels=Accessibility&page=1&state=open)
+
 The AE should both be accessible & produce well formatted HTML.
 
 Current Demo Link - ??
@@ -14,6 +16,5 @@ Current Demo Link - ??
 * Proper use of ARIA
 
 ## ATAG 2.0 AA Issues
-
 
 
