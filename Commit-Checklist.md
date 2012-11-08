@@ -18,3 +18,5 @@ We suggest creating branches for hotfixes, docu changes and for each new feature
 1. Do *not* pull your own pull requests ;)
 
 1. Add the commit checklist at the bottom to your pull request.
+
+1. Avoid merge commits - try to keep your local branches clean and uptodate. Use git rebase if needed.
