@@ -15,7 +15,7 @@ Stay up to date and find Aloha Editor on [Twitter](https://twitter.com/alohaedit
 
 ### Contributor Guidelines
 
-* [Contributor Guidelines](https://github.com/alohaeditor/Aloha-Editor/dev/CONTRIBUTING.md)
+* [Contributor Guidelines](https://github.com/alohaeditor/Aloha-Editor/blob/dev/CONTRIBUTING.md)
 
 ## Developer resources
 [[Roadmap]]
