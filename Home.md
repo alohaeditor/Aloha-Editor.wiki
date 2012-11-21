@@ -18,8 +18,8 @@ Stay up to date and find Aloha Editor on [Twitter](https://twitter.com/alohaedit
 * [Contributor Guidelines](https://github.com/alohaeditor/Aloha-Editor/blob/dev/CONTRIBUTING.md)
 
 ## Developer resources
-[[Roadmap]]
 
+* [[Roadmap]]
 * [Write Aloha Editor Plugins Guide](http://aloha-editor.org/guides/writing_plugins.html)
 * [Developing Aloha Editor Guide](http://aloha-editor.org/guides/develop_aloha.html)
 
