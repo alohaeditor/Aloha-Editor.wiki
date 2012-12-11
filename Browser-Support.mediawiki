@@ -14,7 +14,7 @@ To run the tests, visit http://testswarm.aloha-editor.org/run/alohaeditor/.
 Community support:
 * MicroB (Maemo 5 browser)
 
-Mobile devices are not yet supported. Put your ideas for iPad, iPhone, Android, Windows mobile (hehe) in the [[Aloha mobile ideas]]
+Mobile devices are not yet supported.
 
 == Known Issues ==
 
