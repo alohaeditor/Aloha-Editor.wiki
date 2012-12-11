@@ -1,6 +1,6 @@
-We currently support and fix bugs for
+We currently support and fix bugs for the listed browsers.
 
-Official support
+Official support:
 * Internet Explorer >= 8
 * Firefox >= 3.5
 * Safari >= 4
