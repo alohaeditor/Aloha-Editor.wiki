@@ -1,6 +1,6 @@
 We currently support and fix bugs for
 
-official support
+Official support
 * Internet Explorer >= 8
 * Firefox >= 3.5
 * Safari >= 4
@@ -19,4 +19,3 @@ Mobile devices are not yet supported. Put your ideas for iPad, iPhone, Android, 
 == Known Issues ==
 
 * Using the 'Better Pop Up Blocker - Version: 2.1.6' Chrome Plugin causes javascript errors and aloha will therefore not work.
-* Internet Explorer 9 and 10 may crash during editing due to a browser bug. We are currently investigating this.
