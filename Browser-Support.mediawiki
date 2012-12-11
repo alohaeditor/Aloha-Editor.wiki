@@ -11,7 +11,7 @@ The current test status can be viewed at http://testswarm.aloha-editor.org/user/
 
 To run the tests, visit http://testswarm.aloha-editor.org/run/alohaeditor/.
 
-community support
+Community support:
 * MicroB (Maemo 5 browser)
 
 Mobile devices are not yet supported. Put your ideas for iPad, iPhone, Android, Windows mobile (hehe) in the [[Aloha mobile ideas]]
