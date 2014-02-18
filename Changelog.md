@@ -1,8 +1,1 @@
-New changelog entries should not be added directly to the CHANGELOG.md file. Instead add new changelog entries to a file that represents the target branch in which the changes should be pulled.
-
-Example:
-
-Changes for the hotfix branch go into build/hotfix-changelog.md
-Changes for the dev branch go into build/dev-changelog.md
-
-Once a release is executed, the buildmaster will fetch all new changelog entries from the xxx-changelog.md files and merge them in the CHANGELOG.md file.
+[Changelog](http://www.alohaeditor.org/guides/develop_aloha.html#changelog)
