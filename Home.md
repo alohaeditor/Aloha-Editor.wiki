@@ -2,16 +2,15 @@
 
 Aloha Editor is a JavaScript library that replaces ContentEditable with a new way to do content editing.
 
-### Bugs / Questions?
-(https://github.com/alohaeditor/Aloha-Editor/issues)
+### Bugs
+[Issues](https://github.com/alohaeditor/Aloha-Editor/issues)
 
 ### #followTheFrog
 [Twitter](https://twitter.com/alohaeditor)
+|
 [Facebook](https://www.facebook.com/alohaeditor)
+|
 [Blog](http://www.alohaeditor.org/blog)
-
-### Contributor Guidelines
-[Contributor Guidelines](https://github.com/alohaeditor/Aloha-Editor/blob/dev/CONTRIBUTING.md)
 
 ### Licensing
 Aloha Editor is available as Open Source Software licensed under GPLv2 or later.
