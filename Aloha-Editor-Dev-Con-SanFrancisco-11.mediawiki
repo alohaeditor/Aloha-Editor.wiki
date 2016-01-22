@@ -1,5 +1,8 @@
 {{info|Registration open, Conference is free of charge (Hacker Dojo is happy about a $10 donation)}}
+Moved from: http://aloha-editor.org/wiki/Aloha_Editor_Dev_Con_Vienna_11
+
 http://www.aloha-editor.org/images/devcon-sanfrancisco-onair-flat.png
+
 =Aloha Editor Developer Conference=
 
 ==Target audience (topics)==
@@ -64,8 +67,8 @@ Anyone with something to contribute or with the desire to learn is welcome and i
 07:00pm - ''BBQ''
 
 ==Proposed talks, hacks, discussions==
-* Contributing to Aloha Editor (team, roles, architecture, technology, repository, building) by [[User:Balupton|Balupton]]
-* Migration to jQuery UI (status, technical overview, call to arms) by [[User:Balupton|Balupton]]
+* Contributing to Aloha Editor (team, roles, architecture, technology, repository, building) by [https://github.com/balupton balupton]
+* Migration to jQuery UI (status, technical overview, call to arms) by [https://github.com/balupton balupton]
 * Writing a plugin that inserts an hint box
 * Use RDFa as data format (Aloha-Plugin-VIE, see [http://bergie.github.com/VIE/ VIE API])
 * Get drag and drop upload and image resize running
@@ -79,6 +82,7 @@ The Aloha Editor Dev Con is '''free''' thanks to our sponsors but due space limi
 
 ===Participants===
 # Haymo Meran (Italy, [http://twitter.com/draftkraft twitter], [http://gentics.com Gentics]) - aloha team member
+# Benjamin Lupton (Australia, [http://twitter.com/balupton twitter], [http://github.com/balupton GitHub]) - aloha team member
 # Nicolas Karageuzian (France) - [http://twitter.com/nka_11 twitter] aloha team member
 # Petro Salema (Tanzania, [http://petrosalema.com PetroSalema.com]) - frontend developer
 # Henri Bergius (Finland, [http://bergie.iki.fi bergie.iki.fi]) - Midgard core developer, IKS project member
@@ -95,13 +99,14 @@ The Aloha Editor Dev Con is '''free''' thanks to our sponsors but due space limi
 # Doug Chang - google
 # members of the Hacker Dojo Team
 
-===Telecommuters===
-# Benjamin Lupton (Australia, [http://twitter.com/balupton twitter], [http://github.com/balupton GitHub]) - aloha team member
-
 ===Maybes===
 # Rene Kapusta (Austria, [http://twitter.com/rene_kapusta twitter], [http://evo42.net evo42 communications]) - Aloha team member; Drupal / Linked Open Data / Semantic Web Tech
 # Jochen Rau (USA, [http://twitter.com/jocrau twitter], [http://www.typoplanet.com typoplanet]) - TYPO3 Core Team Member
 
 ==Also on at the same time==
-* Semantic technology conference 2011 http://semtech2011.semanticweb.com/
-* TYPO3 conference 2011 http://t3con11-sf.typo3.org/
+* [http://semtech2011.semanticweb.com/ Semantic technology conference 2011]
+* [http://t3con11-sf.typo3.org/ TYPO3 conference 2011]
+
+==Videos==
+* [https://www.youtube.com/watch?v=btxLv8MPsJI Aloha! Behind the Vienna DevCon for Aloha Editor!]
+* [https://www.youtube.com/watch?v=AhgcVEmK8_A Aloha Editor Cube]
