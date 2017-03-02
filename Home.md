@@ -4,7 +4,6 @@ Aloha Editor is a JavaScript library that replaces ContentEditable with a new wa
 
 ---
 
-### #followTheFrog
 [Twitter](https://twitter.com/alohaeditor)
 |
 [Facebook](https://www.facebook.com/alohaeditor)
@@ -16,4 +15,4 @@ Aloha Editor is available as Open Source Software licensed under GPLv2 or later.
 
 If you are a commercial software developer and you want to release your software under a different license than GPLv2 or later licenses, you may purchase commercial licenses from Gentics Software GmbH
 
-For details see: http://www.alohaeditor.org/#shop
+For details see: http://www.alohaeditor.org/
