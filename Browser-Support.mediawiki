@@ -1,18 +1,9 @@
 We currently support and fix bugs for the listed browsers.
 
 Official support:
-* Internet Explorer >= 8
-* Firefox >= 3.5
-* Safari >= 4
-* Chrome >= 11
-* Opera >= 11 (since 0.10)
-
-The current test status can be viewed at http://testswarm.aloha-editor.org/user/alohaeditor/.
-
-To run the tests, visit http://testswarm.aloha-editor.org/run/alohaeditor/.
-
-Community support:
-* MicroB (Maemo 5 browser)
+* Internet Explorer >= 11
+* Firefox latest version
+* Chrome latest version
 
 Mobile devices are not yet supported.
 
